@@ -2,11 +2,58 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>Elijah</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elijah — 个人网站 / Personal Website</title>
+<meta name="description" content="Elijah 的个人网站：自我介绍与个人软件项目。Elijah's personal website — about me and the software projects I'm building.">
+<style>
+  :root { color-scheme: light dark; --fg:#1a1a1a; --bg:#fafafa; --muted:#666; --card:#fff; --line:#e5e5e5; --accent:#2563eb; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#111; --muted:#aaa; --card:#1b1b1b; --line:#2c2c2c; --accent:#60a5fa; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; color:var(--fg); background:var(--bg); line-height:1.7; }
+  main { max-width: 760px; margin: 0 auto; padding: 64px 24px 80px; }
+  h1 { font-size: 2.6rem; margin: 0 0 8px; letter-spacing: .02em; }
+  .tagline { color: var(--muted); font-size: 1.1rem; margin: 0 0 40px; }
+  h2 { font-size: 1.3rem; margin: 44px 0 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; margin-bottom: 16px; }
+  .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); }
+  .en { color: var(--muted); font-size: .95rem; }
+  footer { margin-top: 56px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); padding-top: 20px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
 </head>
 <body>
-<h1>Elijah</h1>
-<p>你好，我是 Elijah。这是我的个人网站，欢迎来到这里！</p>
-<p>这里是我的自我介绍占位内容，后续会补充更多关于我的信息。</p>
+<main>
+  <h1>Elijah</h1>
+  <p class="tagline">你好，我是 Elijah。我喜欢把想法做成能用的小工具，这里是我的个人网站，记录我正在做的项目。</p>
+
+  <h2>关于我</h2>
+  <p>我对 AI 工具和自动化很感兴趣，平时会把多个 AI 模型、聊天工具和自己的工作流接在一起，做成顺手的工作台。比起停留在想法，我更喜欢先做出一个能跑的版本，再慢慢打磨。</p>
+  <p class="en">Hi, I'm Elijah. I enjoy turning ideas into small, working tools — especially by wiring AI models and chat apps into workflows I actually use every day. This site is where I keep notes on what I'm building.</p>
+
+  <h2>我正在做的项目</h2>
+
+  <div class="card">
+    <h3>五家 AI 工作室</h3>
+    <p>一个多 AI 协作工作台：可以指定 Gemini、豆包、DeepSeek、ChatGPT 等 AI 成员派活，也可以开圆桌讨论，让它们轮流发言、互相回应，最后自动生成一份深度总结。</p>
+  </div>
+
+  <div class="card">
+    <h3>TikTok 新闻综合工作台</h3>
+    <p>为短视频新闻内容准备的选题与生产工作台，用来跟踪热点话题和新闻线索、管理内容排期和制作进度。</p>
+  </div>
+
+  <div class="card">
+    <h3>微信机器人接入</h3>
+    <p>把微信消息接入我的 AI 工作流：在微信里就能给不同的 AI 成员派活，回复会带上说话人署名发回微信，图片和文件则留在工作台里预览下载。</p>
+  </div>
+
+  <h2>这个网站</h2>
+  <p>这是我的个人主页，用来做自我介绍、展示个人项目，也会陆续补充我做东西的过程和心得。欢迎常来看看。</p>
+  <p class="en">This is my personal homepage for introducing myself and showcasing my projects. More write-ups on how I build things will be added over time.</p>
+
+  <footer>© Elijah · Built with HTML &amp; GitHub Pages</footer>
+</main>
 </body>
 </html>
